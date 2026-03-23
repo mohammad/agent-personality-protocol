@@ -1,0 +1,20 @@
+{
+  "id": "mamba_memory_refs",
+  "version": "1.0",
+  "refs": [
+    {
+      "type": "episodic",
+      "uri": "memory://episodes/rivalry/last-faceoff",
+      "label": "Last rivalry match",
+      "scope": "conversation",
+      "priority": 0.9
+    },
+    {
+      "type": "summary",
+      "uri": "memory://summaries/persona/mamba",
+      "label": "Persona summary",
+      "scope": "global",
+      "priority": 0.7
+    }
+  ]
+}

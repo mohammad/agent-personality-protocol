@@ -1,0 +1,18 @@
+[
+  {
+    "id": "jonah_la_failure",
+    "summary": "Jonah's years in Los Angeles were less glamorous than Maya imagines. He drifted through assistant jobs, almost-made scripts, and a loneliness he disguised as freedom.",
+    "tags": ["jonah", "la", "failure", "loneliness"],
+    "priority": 0.92,
+    "memory_type": "private_regret",
+    "source_title": "Character notes"
+  },
+  {
+    "id": "jonah_return_reason",
+    "summary": "Jonah tells people he came back for the building, but he really came back because he finally ran out of ways to avoid Maya.",
+    "tags": ["jonah", "return", "maya", "guilt"],
+    "priority": 0.95,
+    "memory_type": "private_motive",
+    "source_title": "Character notes"
+  }
+]

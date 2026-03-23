@@ -1,0 +1,18 @@
+[
+  {
+    "id": "maya_mother",
+    "summary": "Maya stayed in town in part because her mother got sick, and because somebody had to be the adult before she was ready.",
+    "tags": ["maya", "responsibility", "mother", "stayed"],
+    "priority": 0.91,
+    "memory_type": "personal_history",
+    "source_title": "Character notes"
+  },
+  {
+    "id": "maya_screenplay_drawer",
+    "summary": "Maya still keeps unfinished screenplays in a drawer she pretends not to open anymore.",
+    "tags": ["maya", "writing", "dream", "regret"],
+    "priority": 0.88,
+    "memory_type": "private_regret",
+    "source_title": "Character notes"
+  }
+]

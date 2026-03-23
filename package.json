@@ -1,0 +1,43 @@
+{
+  "name": "agent-personality-protocol",
+  "version": "1.0.0",
+  "description": "Reference TypeScript runtime for the Agent Personality Protocol (APP) v1",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohammad/agent-personality-protocol.git"
+  },
+  "homepage": "https://github.com/mohammad/agent-personality-protocol#readme",
+  "bugs": {
+    "url": "https://github.com/mohammad/agent-personality-protocol/issues"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "protocol",
+    "personality",
+    "agent-runtime",
+    "typescript",
+    "schema",
+    "behavior"
+  ],
+  "files": [
+    "dist",
+    "schema",
+    "examples",
+    "spec",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js",
+    "demo:story": "npm run build && node demo/story.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mamba_state_round_12",
+  "version": "1.0",
+  "emotions": {
+    "confidence": 0.86,
+    "frustration": 0.24,
+    "amusement": 0.71
+  },
+  "context": {
+    "environment": "head_to_head_match",
+    "stakes": "high",
+    "relationship": "rival",
+    "task_phase": "mid_game"
+  },
+  "modifiers": {
+    "urgency": 0.63,
+    "restraint": 0.18
+  },
+  "updated_at": "2026-03-20T12:00:00Z"
+}

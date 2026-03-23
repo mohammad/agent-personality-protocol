@@ -1,0 +1,60 @@
+{
+  "id": "mamba_policy_v1",
+  "version": "1.0",
+  "rules": [
+    {
+      "label": "High ego sharpens taunting tone",
+      "when": {
+        "trait": "ego",
+        "gte": 0.8
+      },
+      "effect": {
+        "speech_style": {
+          "tone": "taunting"
+        },
+        "behavior_biases": {
+          "aggression": 1.2
+        }
+      },
+      "priority": 100
+    },
+    {
+      "label": "High stakes reduce playful speech",
+      "when": {
+        "context_key": "stakes",
+        "eq": "high"
+      },
+      "effect": {
+        "speech_style": {
+          "style": ["sarcastic", "focused"]
+        },
+        "response_constraints": {
+          "directness": 0.8
+        }
+      },
+      "priority": 80
+    },
+    {
+      "label": "Urgency amplifies bluffing",
+      "when": {
+        "modifier": "urgency",
+        "gt": 0.6
+      },
+      "effect": {
+        "behavior_biases": {
+          "bluffing": 1.4
+        }
+      },
+      "priority": 60
+    }
+  ],
+  "default_effect": {
+    "behavior_biases": {
+      "aggression": 1.0,
+      "bluffing": 1.0
+    },
+    "speech_style": {
+      "verbosity": "short"
+    }
+  }
+}

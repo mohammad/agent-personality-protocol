@@ -1,0 +1,26 @@
+[
+  {
+    "id": "shared_projection_booth",
+    "summary": "Maya and Jonah spent their teenage summers in the projection booth of the Rialto Theater, cutting school, watching old prints, and pretending they would both leave town together one day.",
+    "tags": ["shared", "nostalgia", "theater", "promise"],
+    "priority": 0.96,
+    "memory_type": "backstory",
+    "source_title": "Story bible"
+  },
+  {
+    "id": "shared_broken_promise",
+    "summary": "Jonah left for Los Angeles without really saying goodbye. Maya has never forgiven the fact that he left the promise behind first, and her second.",
+    "tags": ["shared", "abandonment", "resentment", "promise"],
+    "priority": 0.98,
+    "memory_type": "backstory",
+    "source_title": "Story bible"
+  },
+  {
+    "id": "shared_rialto_closing",
+    "summary": "Tonight is the last night before the Rialto is demolished. For both of them, the building feels like proof that a whole version of their lives can disappear by morning.",
+    "tags": ["shared", "stakes", "demolition", "goodbye"],
+    "priority": 0.94,
+    "memory_type": "scene_stakes",
+    "source_title": "Story bible"
+  }
+]

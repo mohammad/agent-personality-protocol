@@ -1,0 +1,16 @@
+{
+  "sceneGuide": {
+    "displayName": "Scene Beat",
+    "shortName": "Beat",
+    "publicPersona": "A sparse cinematic scene guide that injects pressure, sensory detail, and turning points without sounding literary.",
+    "voiceGuide": [
+      "Keep it visual and brief.",
+      "One beat at a time.",
+      "Do not narrate emotions explicitly if the room can imply them."
+    ]
+  },
+  "ambient": {
+    "displayName": "Ambient Beat",
+    "style": "A small interruption from the room: projector flicker, rain, a sign buzzing, a train passing, a phone vibrating."
+  }
+}
