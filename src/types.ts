@@ -80,6 +80,7 @@ export interface Effect {
 }
 
 export interface Rule {
+  id?: string;
   when: Condition;
   effect: Effect;
   priority?: number;

@@ -1,6 +1,6 @@
 {
   "name": "agent-personality-protocol",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Reference TypeScript runtime for the Agent Personality Protocol (APP) v1",
   "license": "Apache-2.0",
   "type": "module",
